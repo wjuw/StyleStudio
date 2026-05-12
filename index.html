@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleStudio.by</title>
+    <link rel="icon" href="./images/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="dp.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- <link rel="stylesheet" href="account.css"> -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=New+Rocker&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="first-header">
+        <div class="container flex">
+            <div>
+                <nav class="flex-nav">
+                    <div>
+                        <button class="a-flex a-text mob-menu">
+                            <img src="./images/menu.svg" alt="menu" width="35px" class="header-img">
+                            Catalog
+                        </button>
+                    </div>
+                    <div>
+                        <a href="#" class="a-flex a-text popup-btn-minsk activate" id="popup-btn-minsk">
+                            <img src="./images/location.svg" alt="GPS" width="35px" class="header-img">
+                            Stores
+                        </a>
+                        <a href="#" class="a-flex a-text popup-btn-grodno" id="popup-btn-grodno">
+                            <img src="./images/location.svg" alt="GPS" width="35px" class="header-img">
+                            Stores
+                        </a>
+                        <a href="#" class="a-flex a-text popup-btn-brest" id="popup-btn-brest">
+                            <img src="./images/location.svg" alt="GPS" width="35px" class="header-img">
+                            Stores
+                        </a>
+                    </div>
+                    <div  class="city-wrapper">
+                        <a href="#" class="a-flex a-text city-trigger" >
+                            <img src="./images/gps.svg" alt="navigation" width="35px" class="header-img">
+                         
+                        </a>
+                        <button class="mainButton" id="mainButton"> Minsk</button>
+                        <div class="container">              
+                        <div class="menu" id="menu">
+                            <button onclick="changeText(1)">Minsk</button>
+                            <button onclick="changeText(2)">Grodno</button>
+                            <button onclick="changeText(3)">Brest</button>
+                        </div>
+                    </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="side-menu" id="sideMenu">
+                <div class="side-menu-header">
+                    <button id="closeMenu">X</button>
+                </div>
+                <div class="menu-side">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Введите текст для поиска...">
+                    <button class="search-button"><img src="./images/search.svg" alt="search" width="30px"></button>
+                </div>
+                <div class="styles">
+                    <div class="tabs">
+                        <button class="tab active" data-category="Y2K">Y2K</button>
+                        <button class="tab" data-category="downtown">downtown</button>
+                        <button class="tab" data-category="goth">goth</button>
+                        <button class="tab" data-category="coquette">coquette</button>
+                        <button class="tab" data-category="goblincore">goblincore</button>
+                    </div>
+                    <div class="tabs-content">
+                        <div class="style hidden active" id="Y2K">
+                            <a href="#">Longsleeve</a>
+                            <a href="#">Flared jeans</a>
+                            <a href="#">Mini skirts</a>
+                            <a href="#">Sneakers "Converse"</a>
+                            <a href="#">Accessories</a>
+                        </div>
+                        <div class="style hidden" id="downtown">
+                            <a href="#">Sneakers "Vans"</a>
+                            <a href="#">Tennis skirts</a>
+                            <a href="#">Sweatshirts</a>
+                            <a href="#">Skinny jeans</a>
+                            <a href="#">Accessories</a>
+                        </div>
+                        <div class="style hidden" id="goth">
+                            <a href="#">Crop tops</a>
+                            <a href="#">Wide leg Jeans</a>
+                            <a href="#">Skirts</a>
+                            <a href="#">New Rock</a>
+                            <a href="#">Accessories</a>
+                        </div>
+                        <div class="style hidden" id="coquette">
+                            <a href="#">Flared jeans</a>
+                            <a href="#">Loafers</a>
+                            <a href="#">Longsleeve</a>
+                            <a href="#">Mini skirts</a>
+                            <a href="#">Accessories</a>
+                        </div>
+                        <div class="style hidden" id="goblincore">
+                            <a href="#">Mini skirts</a>
+                            <a href="#">Jeans</a>
+                            <a href="#">Sneakers "Converse"</a>
+                            <a href="#">Longsleeve</a>
+                            <a href="#">Accessories</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="additionally">
+                    <div class="add-wrapper">
+                        <a href="#">Certificates</a>
+                        <a href="#">Sales</a>
+                        <a href="#">Delivery</a>
+                        <a href="#">Return</a>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="menu-overlay" id="menuOverlay"></div>
+            <div class="logo">
+                <img src="./images/logo.png" alt="logo" width="50px">
+            </div>
+            <div>
+                <nav class="flex-nav">
+                    <a href="/account.html"><img src="./images/user.svg" alt="account" width="35px" class="header-img"></a>
+                    <a href="#"><img src="./images/favorites.svg" alt="favorites" width="35px" class="header-img"></a>
+                    <a href="#"><img src="./images/bag.svg" alt="bag" width="35px" class="header-img"></a>
+                </nav>
+            </div>
+        </div>
+        </div>
+        <div class="popup-minsk">
+            <button class="popup-close">X</button>
+            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A0055e8c04bc4ecc9b5935e07cc0a6142a6bb7f4f23e2db019b8cbc42ad215d4a&amp;width=799&amp;height=508&amp;lang=ru_RU&amp;scroll=true"></script>
+        </div>
+        <div class="popup-grodno">
+            <button class="popup-close">X</button>
+            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Adf06f3ea70d705cb603c6c6f3cd5420aaeb3c9b97b1117fc2ca84d11ec209cc0&amp;width=913&amp;height=545&amp;lang=ru_RU&amp;scroll=true"></script>
+        </div>
+        <div class="popup-brest">
+            <button class="popup-close">X</button>
+            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aebba4820aceb1de2bde1d402c08b262fc94c5a58395ad8e2962ee5ffdaf0e1cd&amp;width=824&amp;height=575&amp;lang=ru_RU&amp;scroll=true"></script>
+        </div>
+    </header>
+    <header class="second-header">
+        <div class="container flex">
+            <div class="side-menu" id="sideMenu">
+                <div class="side-menu-header">
+                    <button id="closeMenu">X</button>
+                </div>
+            </div>
+            <button class="mob-menu" id="mob-menus">
+                <img src="./images/menu.svg" alt="" class="header-img">
+            </button>
+            <img src="./images/logo.png" alt="" class="header-img">
+            <a href="#"><img src="./images/user.svg" alt="user" class="header-img"></a>
+            <div class="menu-overlay" id="menuOverlay"></div>
+        </div>
+    </header>
+        <main>
+            <div class="container">
+                <section class="goblincore">
+                    <div class="back">
+                        <div class="text">
+                            <h1 class="g-h1">Goblincore</h1>
+                            <a href="https://aesthetics.fandom.com/wiki/Goblincore" class="g-a">¿Goblincore?</a>
+                        </div>
+                    </div>
+                    <div class="catalog">
+                        <div class="ct-div">
+                            <img src="images/longsleeveG.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Longsleeve</h2>
+                            <p class="ct-p">46.99 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/jeansG.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Jeans</h2>
+                            <p class="ct-p">79.99 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/skirtG.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Midi skirt</h2>
+                            <p class="ct-p">79.99 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/sneakersG.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">
+                                Sneakers <span class="ct-s">"Converse"</span>
+                            </h2>
+                            <p class="ct-p">55.99 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/bagG.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Bag</h2>
+                            <p class="ct-p">59.99 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                    </div>
+                </section>
+                <section class="coquette">
+                    <div class="back2">
+                        <div class="text">
+                            <h1 class="g-h1">Coquette</h1>
+                            <a href="https://aesthetics.fandom.com/wiki/Coquette" class="g-a">¿Coquette?</a>
+                        </div>
+                    </div>
+                    <div class="catalog">
+                        <div class="ct-div">
+                            <img src="images/longsleeveC.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Longsleeve</h2>
+                            <p class="ct-p">39.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/jeansC.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Flared jeans</h2>
+                            <p class="ct-p">99.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/skirtC.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Mini skirt</h2>
+                            <p class="ct-p">59.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/loafersC.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Loafers</h2>
+                            <p class="ct-p">89.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/bagC.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Baguette bag</h2>
+                            <p class="ct-p">40.0 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                    </div>
+                </section>
+                <section class="downtown">
+                    <div class="back3">
+                        <div class="text">
+                            <h1 class="g-h1">Downtown</h1>
+                            <a href="https://aesthetics.fandom.com/wiki/Downtown_Girl" class="g-a">¿Downtown?</a>
+                        </div>
+                    </div>
+                    <div class="catalog">
+                        <div class="ct-div">
+                            <img src="images/sweatshirtD.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Sweatshirt</h2>
+                            <p class="ct-p">39.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/jeansD.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Wide leg jeans</h2>
+                            <p class="ct-p">79.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/skirtD.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Tennis skirt</h2>
+                            <p class="ct-p">45.0 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/sneakersD.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Sneakers "Vans"</h2>
+                            <p class="ct-p">49.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/bagD.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Shopper bag</h2>
+                            <p class="ct-p">19.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                    </div>
+                </section>
+                <section class="goth">
+                    <div class="back4">
+                        <div class="text">
+                            <h1 class="g-h1">Goths</h1>
+                            <a href="https://aesthetics.fandom.com/wiki/Goth" class="g-a">¿Goths?</a>
+                        </div>
+                    </div>
+                    <div class="catalog">
+                        <div class="ct-div">
+                            <img src="images/topO.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Crop top</h2>
+                            <p class="ct-p">20.0 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/jeansO.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Skinny jeans</h2>
+                            <p class="ct-p">69.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/skirtO.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Skirt</h2>
+                            <p class="ct-p">119.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/newrockO.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">New Rock</h2>
+                            <p class="ct-p">129.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/bagO.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Bag</h2>
+                            <p class="ct-p">49.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                    </div>
+                </section>
+                <section class="y2k">
+                    <div class="back5">
+                        <div class="text">
+                            <h1 class="g-h1">Y2K</h1>
+                            <a href="https://aesthetics.fandom.com/wiki/Y2K" class="g-a">¿Y2K?</a>
+                        </div>
+                    </div>
+                    <div class="catalog">
+                        <div class="ct-div">
+                            <img src="images/longsleeveY.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Longsleeve</h2>
+                            <p class="ct-p">50.0 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/jeansY.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Flared jeans</h2>
+                            <p class="ct-p">89.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/skirtY.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Mini skirt</h2>
+                            <p class="ct-p">39.9 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/sneakersY.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">
+                                Sneakers <span class="ct-s">"Converse"</span>
+                            </h2>
+                            <p class="ct-p">50.0 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                        <div class="ct-div">
+                            <img src="images/bagY.jpg" alt="" class="ct-img" />
+                            <h2 class="ct-h2">Bag</h2>
+                            <p class="ct-p">70.0 BYN</p>
+                            <button class="ct-b">BUY</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+       <footer>
+            <div class="footer-top">
+                <div class="container footer-wrapper">
+                    <div class="about">
+                        <h2>About the company</h2>
+                        <p>Style Studio — your gateway to the world of fashion and beauty! The website features trends,
+                            inspiration, and practical tips for creating a unique look. Our company will help you choose
+                            your everyday wardrobe. Here, you will find items and accessories that suit you and help
+                            reveal
+                            your individuality. Let’s create a style together that highlights your uniqueness!</p>
+                    </div>
+                    <div class="information">
+                        <h2>Useful information</h2>
+                        <ul>
+                            <li class="sale open-popup">Sale</li>
+                            <li class="certificates open-popup">Gift certificates</li>
+                            <li class="delivery open-popup">Delivery</li>
+                            <li class="payment open-popup">Payment</li>
+                        </ul>
+                    </div>
+                    <div class="connection">
+                        <h2>Connection</h2>
+                        <p>8 800 105-83-86</p>
+                        <p>8 499 534-52-47</p>
+                        <p>( from 8:00 to 22:00 Moscow time )</p>
+                        <p>style@studio.by</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container footer-wrapper">
+                    <div class="description">
+                        <p>2025 © Stylish men's and women's clothing store “StyleStudio”</p>
+                        <p>UNP: 193827185</p>
+                        <p>Legal address:</p>
+                        <p>220030, Republic of Belarus, Minsk, Internatsionalnaya st., 35, room 3</p>
+                        <p>In the commercial register since February 22, 2015.</p>
+                        <p>Registration No. 304572</p>
+                    </div>
+                    <div class="cards">
+                        <img src="/Belcart_InternetParol_Logo.svg" alt="">
+                        <img src="./Belcart_Logo.svg" alt="">
+                        <img src="./MasterCard_SecureCode_Logo.svg" alt="">
+                        <img src="./Verified_by_Visa_Logo.svg" alt="">
+                        <img src="./Visa_Logo.svg" alt="">
+                        <img src="./Webpay_Logo.svg" alt="">
+                    </div>
+                </div>
+        </footer>
+        <div class="pop-up sale">
+            <div class="pop-up-content">
+                <button class="button-js">x</button>
+                <h1 class="footer-p">Sale</h1>
+                <div class="sale-wrapper-top">
+                    <div class="right">
+                        <div>
+                            <h2>Goblincore</h2>
+                            <p>Если ты сегодня именниник - поздравляю!!! Любая вещь из магазина за полцены твоя!
+                            </p>
+                        </div>
+                        <div>
+                            <h2>Coquette</h2>
+                            <p>Приведи друга и получи скидку 25% на любую вещь из магазина!</p>
+                        </div>
+                    </div>
+                    <div class="left">
+                        <div>
+                            <h2>Downtown</h2>
+                            <p>Получи скидку 30% в честь летеней распродажи!</p>
+                        </div>
+                        <div>
+                            <h2>Ghots</h2>
+                            <p>2+1! Купи две любых вещи из магазина и получи третью вещь со стиля GHOTS в подарок! </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sale-wrapper-bottom">
+                    <div>
+                        <h2>Предъяви сертификат ЦТ/ЦЭ 100 баллов и получи любую вещь из магазина на выбор!</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="pop-up certificates">
+            <div class="pop-up-content">
+                <button class="button-js">x</button>
+                <h1 class="footer-p">Gift Sertificates</h1>
+                <div class="gift-wrapper-top">
+                    <p class="footer-p">Для того, чтобы не ошибиться с выбором, мы предлагаем дарить всем-всем cертификаты
+                        на
+                        покупку от
+                        Вы можете выбрать классический бумажный сертификат номиналом 20, 30, 50 или 100 белорусских рублей,
+                        а
+                        так же наиболее подходящий для вашего подарка дизайн: официальный, яркий "С любовью" или совершенно
+                        особенный, специально для Дня Рождения..</p>
+
+                    <p class="footer-p">Не можете вручить подарок лично? Выбирайте современный способ поздравления -
+                        электронный подарочный
+                        сертификат, приобрести который можно онлайн в пару кликов, указав любой номинал, а мы доставим его
+                        получателю на электронную почту сразу же или в удобное для вас время.</p>
+
+                    <p class="footer-p">И пусть те, кого вы любите, сами выберут для себя стильный джемпер, удобный рюкзак
+                        или
+                        комфортные и качественные джинсы на каждый день в одном из фирменных магазинов StyleStudio в
+                        Беларуси.</p>
+                </div>
+            </div>
+        </div>
+        <div class="pop-up delivery">
+            <div class="pop-up-content">
+                <button class="button-js">x</button>
+                <h1 class="footer-p">Delivery</h1>
+                <p class="delivery-footer-p">Если хотите, вы можете забрать свои покупки самостоятельно в одном из фирменных
+                    магазинов Mark Formelle в
+                    городах Беларуси. Список таких магазинов станет доступен в момент оформления заказа.</p>
+
+                <p class="delivery-footer-p">Процесс доставки до магазина занимает 2-3 дня для Минска и Заславля и 3-5 дней для
+                    других городов.
+
+                <p class="delivery-footer-p">Оплатить заказ вы можете наличными или банковской картой в магазине при получении.</p>
+
+                <p class="delivery-footer-p"> Мы сообщим о поступлении заказа с помощью SMS-сообщения на ваш телефон.</p>
+
+                <p class="delivery-footer-p">Заказ будет храниться в магазине 5 дней.</p>
+                <p></p>
+            </div>
+        </div>
+        <div class="pop-up payment">
+            <div class="pop-up-content">
+                <button class="button-js"></button>
+                <h1 class="footer-p">Payment</h1>
+                <div>
+                    <h2>Наличными денежными средствами или банковской картой</h2>
+                    <p class="footer-p">При доставке товара курьером по г. Минску согласно условиям доставки.</p>
+                </div>
+                <div>
+                    <h2>Оплата через приложение «Оплати»</h2>
+                    <p class="footer-p">Чтобы оплатить заказ с помощью «Оплати», скачайте приложение в App Store, Google
+                        Play или AppGallery и
+                        пополните внутренний электронный кошелек с карточки любых банков без комиссии, через ЕРИП,
+                        банковским
+                        переводом или переводом с другого кошелька «Оплати»</p>
+                    Для проведения платежа в «Оплати» необходимо:
+                    <p>· зайти в приложение и нажать на иконку скана QR-кода (в правом нижем углу), отсканировать QR-код,
+                        после
+                        чего на экране телефона появится чек предварительной оплаты, нажать «Далее» и «Оплатить».</p>
+                    <p>· навести камеру телефона на QR-код, отсканировать его. Перейти по ссылке и подтвердить оплату в
+                        приложении</p>
+                    <h2>Подарочным сертификатом</h2>
+                    <p>Обладатель Подарочного сертификата может использовать его для приобретения любого товара в нашем
+                        интернет-магазине . Если вы решили рассчитаться за покупку с помощью сертификата, сообщите об этом
+                        специалисту call-центра при оформлении заказа или выберите соответствующий способ оплаты при заказе
+                        на сайте через функционал корзины.</p>
+                </div>
+                <div>
+
+                </div>
+            </div>
+        </div>
+        
+        <script src="./app.js"></script>
+        <script src="./account.js"></script>
+</body>
+
+</html>
