@@ -129,7 +129,7 @@
             </div>
             <div>
                 <nav class="flex-nav">
-                    <a href="/index.html"><img src="./images/user.svg" alt="account" width="35px" class="header-img" id="account"></a>
+                    <a href="../index.html"><img src="./images/user.svg" alt="account" width="35px" class="header-img" id="account"></a>
                     <a href="#"><img src="./images/favorites.svg" alt="favorites" width="35px" class="header-img" id="favorites"></a>
                     <a href="#"><img src="./images/bag.svg" alt="bag" width="35px" class="header-img" id="bag"></a>
                 </nav>
@@ -138,15 +138,21 @@
         </div>
          <div class="popup-minsk">
             <button class="popup-close">X</button>
-            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A0055e8c04bc4ecc9b5935e07cc0a6142a6bb7f4f23e2db019b8cbc42ad215d4a&amp;width=799&amp;height=508&amp;lang=ru_RU&amp;scroll=true"></script>
+            <div class="map-css">
+                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A0055e8c04bc4ecc9b5935e07cc0a6142a6bb7f4f23e2db019b8cbc42ad215d4a&amp;width=799&amp;height=508&amp;lang=ru_RU&amp;scroll=true"></script>
+            </div>
         </div>
         <div class="popup-grodno">
             <button class="popup-close">X</button>
-            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Adf06f3ea70d705cb603c6c6f3cd5420aaeb3c9b97b1117fc2ca84d11ec209cc0&amp;width=913&amp;height=545&amp;lang=ru_RU&amp;scroll=true"></script>
+            <div class="map-css">
+                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Adf06f3ea70d705cb603c6c6f3cd5420aaeb3c9b97b1117fc2ca84d11ec209cc0&amp;width=913&amp;height=545&amp;lang=ru_RU&amp;scroll=true"></script>
+            </div>
         </div>
         <div class="popup-brest">
             <button class="popup-close">X</button>
-            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aebba4820aceb1de2bde1d402c08b262fc94c5a58395ad8e2962ee5ffdaf0e1cd&amp;width=824&amp;height=575&amp;lang=ru_RU&amp;scroll=true"></script>
+            <div class="map-css">
+                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aebba4820aceb1de2bde1d402c08b262fc94c5a58395ad8e2962ee5ffdaf0e1cd&amp;width=824&amp;height=575&amp;lang=ru_RU&amp;scroll=true"></script>
+            </div>
         </div>
     </header>
 
@@ -263,10 +269,12 @@
                         <span>Support</span>
                     </a>
                 </nav>
-                <button class="logout-btn">
-                    <img src="./images/menu.svg" alt="Logout">
-                    <span>Log Out</span>
-                </button>
+                <a href="/index.html">
+                    <button class="logout-btn">
+                        <img src="./images/menu.svg" alt="Logout">
+                        <span>Log Out</span>
+                    </button>
+                </a>
             </aside>
             <div class="account-content">
                 <div class="content-header">
